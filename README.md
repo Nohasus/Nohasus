@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @Nohasus
-- 👀 I’m interested in code
+- 👀 I’m interested in Linux 🐧
 - 🌱 I’m currently learning Lol
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me no
-- 😄 Pronouns: sus
+- 😄 Pronouns: he/him
 - ⚡ Fun fact: Eggplants contain nicotine
 - 🎶 Piano
 
